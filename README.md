@@ -1,2 +1,2 @@
 # Multi-Model-Serving-Platform
-K8s Serving platform to handle multiple models
+Kubernetes-based multi-model serving platform with canary deployments, auto-scaling, and real-time monitoring.
